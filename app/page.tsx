@@ -24,9 +24,20 @@ const capabilities = [
   "Enterprise Automation",
   "Data Architecture", 
   "Cloud Migration",
-  "AI Integration",
+  "AI & Machine Learning",
   "Security & Compliance",
   "Performance Optimization",
+  "DevOps & CI/CD",
+  "Real-time Analytics",
+];
+
+const industries = [
+  "Financial Services",
+  "Healthcare & Life Sciences",
+  "Retail & E-commerce",
+  "Technology & SaaS",
+  "Manufacturing",
+  "Logistics & Supply Chain",
 ];
 
 const stats = [
@@ -47,6 +58,22 @@ export default function Home() {
     <>
       <div className="gradient-bg" />
       <div className="grid-pattern" />
+      
+      {/* Animated background elements */}
+      <div className="waves-container">
+        <div className="wave" />
+        <div className="wave" />
+        <div className="wave" />
+      </div>
+      <div className="moving-lines">
+        <div className="moving-line" />
+        <div className="moving-line" />
+        <div className="moving-line" />
+        <div className="moving-line" />
+      </div>
+      <div className="orb orb-1" />
+      <div className="orb orb-2" />
+      <div className="orb orb-3" />
 
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 px-6 py-5 backdrop-blur-xl bg-[var(--bg-primary)]/70 border-b border-[var(--border)]">
@@ -74,10 +101,8 @@ export default function Home() {
         <div className="max-w-5xl mx-auto text-center">
           <div className={`space-y-8 ${isLoaded ? 'fade-in-up' : 'opacity-0'}`}>
             <div className="inline-flex items-center gap-3 px-5 py-2.5 rounded-full border border-[var(--border)] bg-[var(--bg-secondary)]/50 text-sm text-[var(--text-secondary)]">
-              <span className="w-2 h-2 rounded-full bg-emerald-500" />
-              Global Operations Active
-              <span className="text-[var(--text-muted)]">•</span>
-              <span className="text-[var(--text-muted)]">Amsterdam • London • Singapore</span>
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              Enterprise Digital Solutions
             </div>
             
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-[0.95]">
@@ -163,9 +188,9 @@ export default function Home() {
               <p className="text-[var(--text-secondary)] text-lg leading-relaxed mb-10">
                 Our multidisciplinary teams bring deep expertise across the entire technology stack, enabling us to solve complex challenges at scale.
               </p>
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-2 gap-3">
                 {capabilities.map((capability) => (
-                  <div key={capability} className="flex items-center gap-3 p-4 rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/20">
+                  <div key={capability} className="flex items-center gap-3 p-4 rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)]/20 hover:border-[var(--accent)]/30 transition-colors">
                     <div className="w-2 h-2 rounded-full bg-[var(--accent)]" />
                     <span className="text-sm font-medium">{capability}</span>
                   </div>
@@ -198,6 +223,26 @@ export default function Home() {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Industries */}
+      <section className="py-24 px-6 border-t border-[var(--border)]">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <p className="text-[var(--accent)] text-sm font-medium uppercase tracking-widest mb-4">Industries</p>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Trusted Across Sectors</h2>
+            <p className="text-[var(--text-secondary)] max-w-2xl mx-auto">
+              We bring specialized expertise to diverse industries, understanding the unique challenges and opportunities in each sector.
+            </p>
+          </div>
+          <div className="flex flex-wrap justify-center gap-4">
+            {industries.map((industry) => (
+              <div key={industry} className="px-6 py-3 rounded-full border border-[var(--border)] bg-[var(--bg-secondary)]/20 text-sm font-medium hover:border-[var(--accent)]/50 hover:bg-[var(--bg-secondary)]/40 transition-all cursor-default">
+                {industry}
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -242,13 +287,18 @@ export default function Home() {
               </div>
               <div className="mt-10 flex items-center gap-8">
                 <div>
-                  <div className="text-3xl font-bold">2015</div>
+                  <div className="text-3xl font-bold">2021</div>
                   <div className="text-sm text-[var(--text-muted)]">Founded</div>
                 </div>
                 <div className="w-px h-12 bg-[var(--border)]" />
                 <div>
-                  <div className="text-3xl font-bold">Amsterdam</div>
-                  <div className="text-sm text-[var(--text-muted)]">Headquarters</div>
+                  <div className="text-3xl font-bold">Global</div>
+                  <div className="text-sm text-[var(--text-muted)]">Operations</div>
+                </div>
+                <div className="w-px h-12 bg-[var(--border)]" />
+                <div>
+                  <div className="text-3xl font-bold">24/7</div>
+                  <div className="text-sm text-[var(--text-muted)]">Support</div>
                 </div>
               </div>
             </div>
@@ -294,8 +344,8 @@ export default function Home() {
                   <p className="text-lg">Amsterdam, The Netherlands</p>
                 </div>
                 <div>
-                  <p className="text-sm text-[var(--text-muted)] uppercase tracking-widest mb-2">Global Presence</p>
-                  <p className="text-lg text-[var(--text-secondary)]">Amsterdam • London • Singapore • New York</p>
+                  <p className="text-sm text-[var(--text-muted)] uppercase tracking-widest mb-2">Response Time</p>
+                  <p className="text-lg text-[var(--text-secondary)]">Within 24 hours</p>
                 </div>
               </div>
             </div>
