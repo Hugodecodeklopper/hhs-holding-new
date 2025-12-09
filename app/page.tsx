@@ -198,28 +198,57 @@ export default function Home() {
               </div>
             </div>
             <div className="relative">
-              <div className="aspect-square rounded-3xl border border-[var(--border)] bg-gradient-to-br from-[var(--bg-secondary)] to-[var(--bg-primary)] overflow-hidden p-12">
-                {/* Abstract geometric visualization */}
-                <div className="relative w-full h-full">
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <div className="w-64 h-64 rounded-full border border-[var(--accent)]/30 animate-pulse-glow" />
+              <div className="aspect-square rounded-3xl border border-[var(--border)] bg-gradient-to-br from-[var(--bg-secondary)] to-[var(--bg-primary)] overflow-hidden">
+                {/* Advanced geometric visualization */}
+                <div className="relative w-full h-full flex items-center justify-center">
+                  {/* Outer rotating ring */}
+                  <div className="absolute w-[85%] h-[85%] rounded-full border border-[var(--accent)]/10 animate-spin" style={{ animationDuration: '60s' }}>
+                    <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-[var(--accent)]/60" />
+                    <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 w-1.5 h-1.5 rounded-full bg-purple-500/60" />
                   </div>
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <div className="w-48 h-48 rounded-full border border-purple-500/30" style={{ animationDelay: '0.5s' }} />
+                  
+                  {/* Second ring */}
+                  <div className="absolute w-[70%] h-[70%] rounded-full border border-purple-500/15 animate-spin" style={{ animationDuration: '45s', animationDirection: 'reverse' }}>
+                    <div className="absolute top-1/2 right-0 translate-x-1/2 -translate-y-1/2 w-1.5 h-1.5 rounded-full bg-emerald-500/80" />
                   </div>
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <div className="w-32 h-32 rounded-full bg-gradient-to-br from-[var(--accent)]/20 to-purple-500/20 backdrop-blur-xl" />
+                  
+                  {/* Third ring with dashed effect */}
+                  <div className="absolute w-[55%] h-[55%] rounded-full border border-dashed border-[var(--accent)]/20 animate-spin" style={{ animationDuration: '30s' }} />
+                  
+                  {/* Inner pulsing rings */}
+                  <div className="absolute w-[40%] h-[40%] rounded-full border border-[var(--accent)]/30 animate-ping" style={{ animationDuration: '3s' }} />
+                  <div className="absolute w-[40%] h-[40%] rounded-full border border-[var(--accent)]/20" />
+                  
+                  {/* Gradient glow layer */}
+                  <div className="absolute w-[30%] h-[30%] rounded-full bg-gradient-to-br from-[var(--accent)]/30 to-purple-600/20 blur-xl" />
+                  
+                  {/* Core */}
+                  <div className="absolute w-[20%] h-[20%] rounded-full bg-gradient-to-br from-[var(--accent)] to-[var(--accent)]/80 shadow-2xl shadow-[var(--accent)]/40">
+                    <div className="absolute inset-1 rounded-full bg-gradient-to-br from-white/20 to-transparent" />
                   </div>
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <div className="w-16 h-16 rounded-full bg-[var(--accent)] shadow-lg shadow-[var(--accent)]/50" />
+                  
+                  {/* Floating particles */}
+                  <div className="absolute w-full h-full animate-spin" style={{ animationDuration: '25s' }}>
+                    <div className="absolute top-[15%] left-[20%] w-1 h-1 rounded-full bg-[var(--accent)]/50" />
+                    <div className="absolute top-[25%] right-[15%] w-0.5 h-0.5 rounded-full bg-purple-400/50" />
+                    <div className="absolute bottom-[20%] left-[25%] w-1 h-1 rounded-full bg-emerald-400/40" />
                   </div>
-                  {/* Orbiting dots */}
-                  <div className="absolute inset-0 animate-spin" style={{ animationDuration: '20s' }}>
-                    <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-emerald-500" />
-                  </div>
-                  <div className="absolute inset-0 animate-spin" style={{ animationDuration: '15s', animationDirection: 'reverse' }}>
-                    <div className="absolute bottom-8 right-8 w-2 h-2 rounded-full bg-purple-500" />
-                  </div>
+                  
+                  {/* Data flow lines */}
+                  <svg className="absolute inset-0 w-full h-full opacity-20" viewBox="0 0 100 100">
+                    <path d="M50 10 Q 80 30, 50 50 T 50 90" fill="none" stroke="url(#gradient1)" strokeWidth="0.3" className="animate-pulse" />
+                    <path d="M10 50 Q 30 20, 50 50 T 90 50" fill="none" stroke="url(#gradient2)" strokeWidth="0.3" className="animate-pulse" style={{ animationDelay: '1s' }} />
+                    <defs>
+                      <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stopColor="var(--accent)" />
+                        <stop offset="100%" stopColor="transparent" />
+                      </linearGradient>
+                      <linearGradient id="gradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stopColor="#a855f7" />
+                        <stop offset="100%" stopColor="transparent" />
+                      </linearGradient>
+                    </defs>
+                  </svg>
                 </div>
               </div>
             </div>
