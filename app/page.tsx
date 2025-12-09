@@ -353,45 +353,35 @@ export default function Home() {
 
       {/* Contact */}
       <section id="contact" className="py-32 px-6 border-t border-[var(--border)] bg-[var(--bg-secondary)]/30">
-        <div className="max-w-7xl mx-auto">
-          <div className="grid lg:grid-cols-2 gap-20">
+        <div className="max-w-4xl mx-auto text-center">
+          <p className="text-[var(--accent)] text-sm font-medium uppercase tracking-widest mb-4">Contact</p>
+          <h2 className="text-4xl md:text-5xl font-bold mb-6">Get in Touch</h2>
+          <p className="text-[var(--text-secondary)] text-xl leading-relaxed mb-12 max-w-2xl mx-auto">
+            Ready to discuss your next project? Reach out directly and our team will respond within 24 hours.
+          </p>
+          
+          <a 
+            href="mailto:contact@hhsholding.com" 
+            className="btn-primary inline-flex items-center gap-3 px-10 py-5 rounded-xl font-medium text-lg mb-16"
+          >
+            <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+            contact@hhsholding.com
+          </a>
+
+          <div className="grid md:grid-cols-3 gap-8 pt-12 border-t border-[var(--border)]">
             <div>
-              <p className="text-[var(--accent)] text-sm font-medium uppercase tracking-widest mb-4">Contact</p>
-              <h2 className="text-4xl md:text-5xl font-bold mb-6">Get in Touch</h2>
-              <p className="text-[var(--text-secondary)] text-lg leading-relaxed mb-10">
-                Whether you&apos;re exploring a new initiative or ready to transform your operations, our team is here to help.
-              </p>
-              <div className="space-y-6">
-                <div>
-                  <p className="text-sm text-[var(--text-muted)] uppercase tracking-widest mb-2">Email</p>
-                  <a href="mailto:contact@hhsholding.com" className="text-xl text-[var(--accent)] hover:text-white transition-colors">
-                    contact@hhsholding.com
-                  </a>
-                </div>
-                <div>
-                  <p className="text-sm text-[var(--text-muted)] uppercase tracking-widest mb-2">Headquarters</p>
-                  <p className="text-lg">Amsterdam, The Netherlands</p>
-                </div>
-                <div>
-                  <p className="text-sm text-[var(--text-muted)] uppercase tracking-widest mb-2">Response Time</p>
-                  <p className="text-lg text-[var(--text-secondary)]">Within 24 hours</p>
-                </div>
-              </div>
+              <p className="text-sm text-[var(--text-muted)] uppercase tracking-widest mb-3">Headquarters</p>
+              <p className="text-lg font-medium">Amsterdam, The Netherlands</p>
             </div>
-            <div className="bg-[var(--bg-primary)] rounded-2xl border border-[var(--border)] p-8">
-              <h3 className="text-xl font-bold mb-6">Send us a message</h3>
-              <form className="space-y-4">
-                <div className="grid grid-cols-2 gap-4">
-                  <input type="text" placeholder="First name" className="w-full px-4 py-3 rounded-lg bg-[var(--bg-secondary)] border border-[var(--border)] text-white placeholder-[var(--text-muted)] focus:outline-none focus:border-[var(--accent)]" />
-                  <input type="text" placeholder="Last name" className="w-full px-4 py-3 rounded-lg bg-[var(--bg-secondary)] border border-[var(--border)] text-white placeholder-[var(--text-muted)] focus:outline-none focus:border-[var(--accent)]" />
-                </div>
-                <input type="email" placeholder="Email address" className="w-full px-4 py-3 rounded-lg bg-[var(--bg-secondary)] border border-[var(--border)] text-white placeholder-[var(--text-muted)] focus:outline-none focus:border-[var(--accent)]" />
-                <input type="text" placeholder="Company" className="w-full px-4 py-3 rounded-lg bg-[var(--bg-secondary)] border border-[var(--border)] text-white placeholder-[var(--text-muted)] focus:outline-none focus:border-[var(--accent)]" />
-                <textarea placeholder="Tell us about your project" rows={4} className="w-full px-4 py-3 rounded-lg bg-[var(--bg-secondary)] border border-[var(--border)] text-white placeholder-[var(--text-muted)] focus:outline-none focus:border-[var(--accent)] resize-none" />
-                <button type="submit" className="btn-primary w-full py-4 rounded-lg font-medium">
-                  Submit Inquiry
-                </button>
-              </form>
+            <div>
+              <p className="text-sm text-[var(--text-muted)] uppercase tracking-widest mb-3">Response Time</p>
+              <p className="text-lg font-medium">Within 24 hours</p>
+            </div>
+            <div>
+              <p className="text-sm text-[var(--text-muted)] uppercase tracking-widest mb-3">Availability</p>
+              <p className="text-lg font-medium">Global Operations</p>
             </div>
           </div>
         </div>
